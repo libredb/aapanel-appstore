@@ -5,7 +5,7 @@
     "apptype": "Database",
     "appTypeCN": "数据库",
     "appversion": [
-        {"m_version":"1","s_version":["58.0"]}
+        {"m_version":"1","s_version":["60.2","58.0"]}
     ],
     "appdesc": "Meilisearch 是用 Rust 写的开源搜索引擎，提供开箱即用的全文检索、拼写容错、同义词与混合语义搜索，毫秒级响应；内置 Web 管理界面，可自助建索引、导入文档、在线搜索调试。",
     "appstatus": 1,
