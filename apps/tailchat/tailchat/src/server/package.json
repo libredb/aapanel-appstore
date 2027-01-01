@@ -43,20 +43,20 @@
     "ejs": "^3.1.6",
     "es6-error": "^4.1.1",
     "execa": "5",
-    "glob": "^10.3.3",
-    "got": "11.8.3",
-    "i18next": "^20.3.5",
+    "glob": "^15.0.14",
+    "got": "11.8.5",
+    "i18next": "^26.3.4",
     "ioredis": "^4.27.6",
     "jsonwebtoken": "^8.5.1",
     "lodash": "^4.17.21",
     "mime": "^2.5.2",
     "mkdirp": "^1.0.4",
     "moment": "^2.29.1",
-    "mongodb": "4.2.1",
-    "mongoose": "6.1.1",
+    "mongodb": "7.9.0",
+    "mongoose": "6.13.15",
     "mongoose-findorcreate": "3.0.0",
     "nanoid": "^3.1.23",
-    "nodemailer": "^6.7.2",
+    "nodemailer": "^10.1.4",
     "oidc-provider": "^7.10.6",
     "p-map": "^4.0.0",
     "promise-retry": "^2.0.1",
@@ -101,7 +101,7 @@
     "inquirer": "^8.2.2",
     "jest": "27.5.1",
     "mini-star": "^1.2.8",
-    "moleculer": "0.14.23",
+    "moleculer": "0.14.36",
     "moleculer-cli": "^0.7.1",
     "neo-blessed": "^0.2.0",
     "ora": "5",
@@ -114,6 +114,6 @@
     "vinyl-fs": "^3.0.3"
   },
   "peerDependencies": {
-    "moleculer": "0.14.23"
+    "moleculer": "0.14.36"
   }
 }
